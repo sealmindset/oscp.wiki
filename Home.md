@@ -8,6 +8,8 @@ http://www.kitploit.com/2016/03/shocker-tool-to-find-and-exploit.html
 http://www.kitploit.com/2016/03/lynis-220-security-auditing-tool-for.html
 http://www.kitploit.com/2016/03/machinae-security-intelligence-collector.html
 http://www.kitploit.com/2016/02/crackmapexecwin-great-crackmapexec-tool.html
+https://n0where.net/ctf-framework-pwntools/
+https://n0where.net/diy-web-proxy-proxenet/
 
 http://www.kitploit.com/2016/03/climber-check-unixlinux-systems-for.html
 http://www.kitploit.com/2016/02/atscan-v62-search-site-server-scanner.html
